@@ -1,0 +1,22 @@
+{
+  "cities": [
+    {
+      "id": 1,
+      "name": "Narasaraopet",
+      "categories": [
+        "Schools",
+        "Colleges & Institutions",
+        "Shopping Centers"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Guntur",
+      "categories": [
+        "Schools",
+        "Colleges & Institutions",
+        "Shopping Centers"
+      ]
+    }
+  ]
+}
